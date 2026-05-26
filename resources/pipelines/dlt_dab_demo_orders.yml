@@ -1,0 +1,15 @@
+resources:
+  pipelines:
+    pipeline_dlt_order_pipeline:
+      name: dlt_order_pipeline
+      libraries:
+        - glob:
+            include: ../Notebooks/dab_demo_orders.sql
+      schema: default
+      continuous: false
+      development: true
+      photon: true
+      channel: PREVIEW
+      catalog: workspace
+      serverless: true
+      root_path: /Workspace/Users/shashikant@logesys.com/New Pipeline 2026-05-26 12:37

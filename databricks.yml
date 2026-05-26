@@ -1,0 +1,24 @@
+bundle:
+  name: DABDemo
+
+include:
+  - src/*.yml
+  - src/env/*.yml
+  - resources/jobs/*.yml
+  - resources/pipelines/*.yml
+
+# permission:
+#   - group_name: admins
+#     level: CAN_MANAGE
+
+targets:
+  dev: 
+    mode: development
+    default: true
+    workspace :
+      host: https://dbc-04d4ef0d-9f84.cloud.databricks.com/
+
+  qa: 
+    default: false
+    workspace :
+      host: https://dbc-04d4ef0d-9f84.cloud.databricks.com/

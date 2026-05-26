@@ -1,0 +1,12 @@
+resources:
+  jobs:
+    dab_demo_job:
+      name: dab_demo_job
+      tasks:
+        - task_key: Demo_Notebook
+          notebook_task:
+            notebook_path: ../Notebooks/Demo_Repo_Notebook.py
+            source: WORKSPACE
+      queue:
+        enabled: true
+      performance_target: PERFORMANCE_OPTIMIZED
